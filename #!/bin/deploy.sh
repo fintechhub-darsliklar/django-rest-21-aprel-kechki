@@ -2,10 +2,10 @@
 
 # Bajarilishi kerak bo'lgan buyruqlar ro'yxati (massiv)
 commands=(
+    "virtualenv venv"
+    "source venv/bin/activate"
     "pip install -r requirements.txt"
-    "python3 manage.py migrate"
-    "python3 script1.py"
-    "python3 script2.py"
+    "python manage.py migrate"
 )
 
 echo "🚀 Loyihani ishga tushirish boshlandi..."
